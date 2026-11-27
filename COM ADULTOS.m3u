@@ -49,8 +49,6 @@ https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 #EXTINF:-1 tvg-id="SBT São Paulo" tvg-name="SBT São Paulo" tvg-logo="https://i.imgur.com/KO1v3pS.png" group-title="CANAIS ON-LINE",SBT CIDADE VERDE FHD
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
-#EXTINF:-1 tvg-id="SBTPara.br" tvg-logo="https://i.imgur.com/srURmsi.png" group-title="CANAIS ON-LINE",SBT | TV Guajará | Tailândia | PA
-https://video05.logicahost.com.br/tvguajara/tvguajara/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LnApLKd.png" group-title="CANAIS ON-LINE",SBT NEWS
 https://amg00527-amg00527c5-amgplt0026.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00527-amg00527c5-amgplt0026/playlist.m3u8?ads.devicemodel=[DEVICE_MODEL]&ads.gdprconsent=[GDPR_CONSENT]&ads.ua=[UA]&ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.devicemake=[DEVICE_MAKE]&ads.devicetype=[DEVICE_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ip=[IP]&ads.targetad=[TARGETAD_ALLOWED]&ads.usprivacy=[US_PRIVACY]&ads.appversion=[APP_VERSION]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.gdpr=[GDPR]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.bundleid=[APP_BUNDLE]&coppa=0&ads.url=[URL]&ads.iu=[IU]&ads.idtype=[IDTYPE]&ads.lmt=[LMT]&ads.content_livestream=[CONTENT_LIVESTREAM]&ads.gpp=[GPP]&ads.channel_name=[CHANNEL_NAME]&ads.network_name=[NETWORK_NAME]&ads.gpp_sid=[GPP_SID]&ads.prodq=[PRODQ]&ads.inv_partner_domain=[INV_PARTNER_DOMAIN]&ads.schain=[SCHAIN]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]
 #EXTINF:-1 type="stream" tvg-id="BAND RJ FHD" tvg-logo="https://painel.binstream.me/lgs_btv/band.png" group-title="CANAIS ON-LINE",BAND RJ FHD
@@ -67,14 +65,10 @@ http://79.127.238.228:14551/
 http://170.83.16.50/AeE/index.m3u8
 #EXTINF:-1 tvg-id="Discovery channel" tvg-name="Discovery Channel" tvg-logo="https://i.imgur.com/dgGgYjc.png" group-title="CANAIS ON-LINE",Discovery Channel HD
 http://hls1.sua.tv:80/live/discoverychannelfhd/s.m3u8
-#EXTINF:-1 tvg-id="SPACE HD" tvg-name="SPACE HD" tvg-logo="https://imgur.com/RxETCgZ.png" group-title="CANAIS ON-LINE",SPACE HD
-http://45.162.64.114/SPACE/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="CANAIS ON-LINE",Studio Universal Latin America Brazil (720p)
 http://187.102.210.46/universo/index.m3u8
 #EXTINF:-1 tvg-id="SonyChannel.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="CANAIS ON-LINE",Sony Channel (Brazil) (720p)
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="PlayTV.br@SD" tvg-logo="https://i.imgur.com/Ikrj3lk.png" group-title="CANAIS ON-LINE",Play TV (Brazil) (720p)
-http://45.162.64.114/PLAY_TV/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.br@SD" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="CANAIS ON-LINE",Nickelodeon (Brazil) (480p)
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="CANAIS ON-LINE",Lifetime Latin America Brazil (720p)
@@ -94,8 +88,6 @@ https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
 https://srv1.zcast.com.br/igo8807/igo8807/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeTV" tvg-name="RedeTV" tvg-logo="https://i.imgur.com/2vYqKX5.png" group-title="CANAIS ON-LINE",TV São Luís Maranhão 
 https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeTV!" tvg-name="RedeTV!" tvg-logo="https://i.imgur.com/2vYqKX5.png" group-title="CANAIS ON-LINE",Imperial TV MA
-https://stmv6.voxtvhd.com.br/imperialtv/imperialtv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeTV!" tvg-name="RedeTV!" tvg-logo="https://i.imgur.com/2vYqKX5.png" group-title="CANAIS ON-LINE",RedTV! Ro
 https://5b33b873179a2.streamlock.net:1443/canal17/livestream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aNrgArC.png" group-title="CANAIS ON-LINE",Flow TV
@@ -126,8 +118,6 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 http://wowza4.catve.com.br:1935/live/livestream/playlist.m3u8?ManoTV
 #EXTINF:-1 tvg-id="ESPN 2" tvg-name="ESPN 2" tvg-logo="https://i.imgur.com/ZAHnoPh.png" group-title="CANAIS ON-LINE",ESPN 2 HD
 http://46.151.196.223:14438/
-#EXTINF:-1 tvg-id="ESPN 4" tvg-name="ESPN 4" tvg-logo="https://i.imgur.com/ErWFVO3.png" group-title="CANAIS ON-LINE",ESPN 4 HD
-http://45.162.64.114:80/ESPN_4/index.m3u8
 #EXTINF:-1 tvg-id="Combate HD" tvg-name="Combate HD" tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="CANAIS ON-LINE",Combate HD
 http://46.151.196.223:14468/
 #EXTINF:-1 tvg-id="Ge TV HD" tvg-name="Ge TV HD" tvg-logo="https://i.imgur.com/TnHuVPZ.png" group-title="CANAIS ON-LINE", Ge TV HD (SamsungTV)
@@ -218,8 +208,6 @@ https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8?ManoTV
 https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/7MCMU3j.png" group-title="CANAIS NOVELAS",Novelissima BR
 https://cis-no-samsung.otteravision.com/cis/no/no_h265.m3u8
-#EXTINF:-1 tvg-id="TNTNovelas.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" group-title="CANAIS NOVELAS",TNT Novelas Brazil (720p)
-http://45.162.64.114/TNT_NOVELAS/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BatygW5.png" group-title="CANAIS ON-LINE",BangBang
 https://abre.ai/lSy5
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/c66e37_a7fc789f6df244b09d8e33fcbb22b2bc~mv2.png/v1/fill/w_86,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/c66e37_a7fc789f6df244b09d8e33fcbb22b2bc~mv2.png" group-title="CANAIS ON-LINE",Tela Brasil TV
@@ -246,16 +234,12 @@ https://video04.logicahost.com.br/cloudingtv/cloudingtv/chunklist_w459304988.m3u
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/QyAPwBx.png" group-title="CANAIS ON-LINE",Toon Googles HD
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5442
-#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/dlTmblr.png" group-title="CANAIS ON-LINE",Cartoon Network HD
-http://45.162.64.114/CARTOON_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/kLaaMg1.png" group-title="CANAIS ON-LINE",Viu TV
 https://stmv5.samcast.com.br/val4355/val4355/playlist.m3u8?hls_ctx=50177u50
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/rT8BEEk.png" group-title="CANAIS ON-LINE",Nicktoons
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="F.Kids" tvg-name="F.Kids" tvg-logo="https://imgur.com/9X7XBlD.png" group-title="CANAIS ON-LINE",Fox Kids
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o
-#EXTINF:-1 tvg-logo="https://i.imgur.com/05E0q6L.png" group-title="CANAIS ON-LINE",TV Gallo
-https://5c483b9d1019c.streamlock.net/8202/8202/playlist-480p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rbc6oFF.png " group-title="CANAIS ON-LINE",D.P.A
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/DPA_Fast_BR/DPA_Fast.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eu93gIQ.png " group-title="CANAIS ON-LINE",Mr Bean Animated
@@ -266,8 +250,6 @@ http://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://d1si3n1st4nkgb.cloudfront.net/10000/88876021/hls/master.m3u8?ads.xumo_channelId=88876021
 #EXTINF:-1  tvg-logo="https://i.imgur.com/1NPDhgI.png" group-title="CANAIS ON-LINE",TV Itapetinga
 https://stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
-#EXTINF:-1 tvg-id="TVSenado.br@SD" tvg-logo="https://i.imgur.com/duy6waL.png" group-title="CANAIS ON-LINE",TV Senado (Brazil) (720p)
-http://45.162.64.114/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="ISTV.br@SD" tvg-logo="https://i.imgur.com/RUKVrOH.png" group-title="CANAIS ON-LINE",ISTV (Brazil) (720p) [Not 24/7]
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/3Wpaz9E.png" group-title="CANAIS RUNTIME",Runtime Ação HD
@@ -597,8 +579,6 @@ https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/47oBUBM.png" group-title="CANAIS | MÚSICA",Gospel Music TV
 https://stmv1.srvif.com/gmusic/gmusic/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BatygW5.png" group-title="CANAIS | MÚSICA",Hip Hop Vai Alem da TV
-https://stmv4.voxtvhd.com.br/carlosdavi6787/carlosdavi6787/playlist.m3u8
 
 ############################################# TV ABERTA ###############################
 
@@ -612,8 +592,6 @@ https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/IAQIkuQ.png" group-title="CANAIS ON-LINE",BS TV
 https://br5093.streamingdevideo.com.br/bstv/bstv/chunklist_w1014792137.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/LrTGoQn.png" group-title="CANAIS ON-LINE",Web TV Classicos
-https://live20.bozztv.com/giatvplayout7/giatv-208272/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/sxB1tnb.png" group-title="CANAIS ON-LINE",PBC TV
 https://stmv2.samcast.com.br/adao6116/adao6116/playlist.m3u8?ManoTV
 #EXTINF:-1 tvg-logo="https://imgur.com/zxFbtNi.png" group-title="CANAIS ON-LINE",AW TV
@@ -644,10 +622,6 @@ https://video09.logicahost.com.br/tvnoticiasagricolas/tvnoticiasagricolas/playli
 https://tbc.zoeweb.tv:443/tbc/tbc/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/faofls5.png" group-title="CANAIS ON-LINE",REDE SECULO 21
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/chunklist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/AUdVAuP.png" group-title="CANAIS ON-LINE",CONECTV
-https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8?ManoTV
-#EXTINF:-1 tvg-logo="https://i.imgur.com/I7XGMhj.png" group-title="CANAIS ON-LINE",TV A Folha
-https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xnBg83J.png" group-title="CANAIS ON-LINE",Astral TV FHD
 https://isaocorp.cloudecast.com/astraltv/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/QmhUB1N.png" group-title="CANAIS ON-LINE",TV Cidade Verde
@@ -660,8 +634,6 @@ https://isaocorp.cloudecast.com/playtv/mono.m3u8
 https://stmv1.srvif.com/seventv/seventv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/MByVw7Z.png" group-title="CANAIS ON-LINE",SPTV
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/XFp4O1Q.png" group-title="CANAIS ON-LINE",Imperial TV
-https://stmv6.voxtvhd.com.br/imperialtv/imperialtv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/X3lIFxM.png" group-title="CANAIS ON-LINE",TV Fala Litoral 
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/chunklist_w1605044150.m3u8
 #EXTINF:-1 tvg-logo="https://3.bp.blogspot.com/-QZhhn6FN9to/UlFrsL3Tt0I/AAAAAAAAbHo/ds9DswoDlWo/s400/Logo%2Bdo%2BSite.png" group-title="CANAIS ON-LINE",CINEPIX
@@ -694,8 +666,6 @@ https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 https://isaocorp.cloudecast.com/tvgramado/tracks-v1/index.fmp4.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BraziTV.png" group-title="CANAIS ON-LINE",BraziTV
 https://cbtvnow.com:5866/hls/livest2024.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/tLkF2BE.png" group-title="CANAIS ON-LINE",TV SIM São Mateus
-https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jbCBogB.png" group-title="CANAIS ON-LINE",TV da Gente
 https://srv6.zcast.com.br/tvdagente/tvdagente/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BJVNmJv.png" group-title="CANAIS ON-LINE",CATVE 2
@@ -714,8 +684,6 @@ https://5cf4a2c2512a2.streamlock.net/tvcnb/tvcnb/chunklist_w130040152.m3u8
 https://5cf4a2c2512a2.streamlock.net/tvcnbamerican/tvcnbamerican/chunklist_w144456680.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/Pw2v6ne.png" group-title="CANAIS ON-LINE",TV NBN
 https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vBlBL5U.png" group-title="CANAIS ON-LINE",VClassic TV
-https://5eaccbab48461.streamlock.net:1936/8112/8112/chunklist_w1549591707.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uMdQYEe.png" group-title="CANAIS ON-LINE",TV Sonata 
 https://video04.logicahost.com.br/isonata/isonata/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/V1mGOJl.png" group-title="CANAIS ON-LINE",Rede Mundo d Televisão 
@@ -770,8 +738,6 @@ https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m
 https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="https://www.cxtv.com.br/" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/69cf38e0cd65c06291dc072f3f9270b1.webp" group-title="CANAIS ON-LINE", TV ARACATI HD CE - Fortaleza
 https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w95153286.m3u8
-#EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/tvgallo.png" group-title="CANAIS ON-LINE", TV GALLO - WEBTV
-https://5c483b9d1019c.streamlock.net/8202/8202/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/zoom.png" group-title="CANAIS ON-LINE", TV ZOOM
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 #EXTINF:-1 tvg-id="https://www.cxtv.com.br/" tvg-logo="https://i.imgur.com/IVUjkii.png" group-title="CANAIS ON-LINE", TV PARAN脕 TURISMO PR - Curitiba
@@ -853,8 +819,6 @@ http://200.194.238.229:8383/live/primer/playlist.m3u8
 https://video01.logicahost.com.br/websptv/websptv/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LuvJMBp.png" group-title="CANAIS ON-LINE", Top Mix TV
 https://video03.logicahost.com.br/topmixtv/topmixtv/chunklist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Zcrcwhy.png" group-title="CANAIS ON-LINE", TV A Folha | Palmas PR
-https://video01.logicahost.com.br/tvafolha/tvafolha/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6aTV1bY.png" group-title="CANAIS ON-LINE", TV CNB
 https://5cf4a2c2512a2.streamlock.net/tvcnb/tvcnb/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PMSiLyy.png" group-title="CANAIS ON-LINE", TV Galega | Blumenau SC
@@ -885,8 +849,6 @@ https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/master.m3u8
 https://stmv5.samcast.com.br/puctvgoias/puctvgoias/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OYtftmG.png" group-title="CANAIS ON-LINE", TV M茫o Amiga
 http://streaming03.zas.media:1935/redemaoamiga/redemaoamiga/live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/H5zWaCa.png" group-title="CANAIS ON-LINE", TV Pai Eterno | GO
-https://video09.logicahost.com.br/paieterno/paieterno/master.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/WAZB0H8e-u5ypkyl_lol08jLETezqqNbtIaafgp7O5m_WtpSb8OVXqmNO0_GW2Q8UFXdXB2E1w=s400-c-k-c0x00ffffff-no-rj" group-title="CANAIS ON-LINE", Space Today TV
 https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eHbBxDyYany25g-L4QOVH5_l5daXY9tfEZPDJS0YHgpW/a_50acwl5q0f0g.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1151111400615550976/MQW6Uj8p.png" group-title="CANAIS ON-LINE", Rede Minas
@@ -901,8 +863,6 @@ https://5b33b873179a2.streamlock.net:1443/live/livestream/playlist.m3u8
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u6DuMQk.png" group-title="CANAIS ON-LINE",NGT SP
 https://isaocorp.cloudecast.com/ngt/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="RTP 1 HD" tvg-logo="https://i.imgur.com/gsS7Kv5.png" group-title="CANAIS ON-LINE",RTP 1 | Portugal
-https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTP Açores" tvg-logo="https://i.imgur.com/vkSRSWQ.png" group-title="CANAIS ON-LINE",RTP Açores | Portugal
 https://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPiAmerica.pt" tvg-logo="https://i.imgur.com/SBlCf1m.png" group-title="CANAIS ON-LINE",RTP Internacional | Portugal
@@ -1785,130 +1745,6 @@ http://sev3u1.sbs/movie/159562668/961586862/3812925.mp4
 http://sev3u1.sbs/movie/159562668/961586862/4253045.mp4
 #EXTINF:-1 type="video" tvg-id="Virando o Jogo" tvg-logo="https://image.tmdb.org/t/p/w500/866Ws6MZITM98oKJJhpbAlmZtcU.jpg" group-title="FILMES NOVOS",Virando o Jogo
 http://sev3u1.sbs/movie/159562668/961586862/4253750.mp4
-#EXTINF:-1 type="video" tvg-id="Madonna: The Celebration Tour in Rio" tvg-logo="https://image.tmdb.org/t/p/w500/mGSCIvmZ8jRHSFzdNZVaeWzVr80.jpg" group-title="MÚSICA | SHOW",Madonna: The Celebration Tour in Rio
-http://sanyyy.top/movie/853147733/119555943/4253751.mp4
-#EXTINF:-1 type="video" tvg-id="A Barraca do Beijo 3" tvg-logo="https://image.tmdb.org/t/p/w500/eqK1FjjTcZ84Yo4ae7Vq7E8rsIo.jpg" group-title="COMÉDIA | ROMANCE",A Barraca do Beijo 3
-http://sanyyy.top/movie/853147733/119555943/4266689.mp4
-#EXTINF:-1 type="video" tvg-id="A Barraca do Beijo" tvg-logo="https://image.tmdb.org/t/p/w500/n2P84bRyMhfabyPZ0nhBxHyngya.jpg" group-title="COMÉDIA | ROMANCE",A Barraca do Beijo
-http://sanyyy.top/movie/853147733/119555943/4266690.mp4
-#EXTINF:-1 type="video" tvg-id="Pulando a Vassoura" tvg-logo="https://image.tmdb.org/t/p/w500/f81nlZHjsyGRmLS0zfI3Dc1w3RU.jpg" group-title="COMÉDIA | DRAMA",Pulando a Vassoura
-http://sanyyy.top/movie/853147733/119555943/4267137.mp4
-#EXTINF:-1 type="video" tvg-id="Hellboy e o Homem Torto (1)" tvg-logo="https://image.tmdb.org/t/p/w500/9KxEyyDnuiDs3Er9nQgpJq9yk8g.jpg" group-title="AÇÃO | MISTÉRIO | TERROR",Hellboy e o Homem Torto (1)
-http://sanyyy.top/movie/853147733/119555943/4269004.mp4
-#EXTINF:-1 type="video" tvg-id="Divertida Mente 2 (1)" tvg-logo="https://image.tmdb.org/t/p/w500/lHKNS35r4RTa9GO72vdadMLxoiV.jpg" group-title="ANIMAÇÃO | AVENTURA",Divertida Mente 2 (1)
-http://sanyyy.top/movie/853147733/119555943/4269095.mp4
-#EXTINF:-1 type="video" tvg-id="No Olho do Furacão" tvg-logo="https://image.tmdb.org/t/p/w300/wKugroGel7UUnM83Kcrn2afPTYB.jpg" group-title="AÇÃO | AVENTURA | POLICIAL | SUSPENSE",No Olho do Furacão
-http://sanyyy.top/movie/853147733/119555943/4269778.mp4
-#EXTINF:-1 type="video" tvg-id="Crime e Desejo" tvg-logo="https://image.tmdb.org/t/p/w500/h41DZREsYkm9Nq0HZ9YMP2pWlJg.jpg" group-title="AÇÃO | BIOGRAFIA | POLICIAL | SUSPENSE",Crime e Desejo
-http://sanyyy.top/movie/853147733/119555943/4269795.mp4
-#EXTINF:-1 type="video" tvg-id="Thor: Ragnarok" tvg-logo="https://image.tmdb.org/t/p/w500/2K45Fp6koAVoeeYS6aMb9BeNt4F.jpg" group-title="AÇÃO | AVENTURA | COMÉDIA | FANTASIA | F.CIENTÍFICA",Thor: Ragnarok
-http://sanyyy.top/movie/853147733/119555943/4269829.mp4
-#EXTINF:-1 type="video" tvg-id="Dragon Ball Super: Broly" tvg-logo="https://image.tmdb.org/t/p/w500/tuay76gZt7kOIb806hTzIktsQDT.jpg" group-title="FILMES NOVOS",Dragon Ball Super: Broly
-http://sanyyy.top/movie/853147733/119555943/4269840.mp4
-#EXTINF:-1 type="video" tvg-id="Último Alvo FHD" tvg-logo="https://image.tmdb.org/t/p/w500/c4T5Mgq6uYK39cjInttIRgTdotq.jpg" group-title="FILMES NOVOS",Último Alvo FHD
-http://sanyyy.top/movie/853147733/119555943/4269841.mp4
-#EXTINF:-1 type="video" tvg-id="Uma Questão de Fé" tvg-logo="https://image.tmdb.org/t/p/w500/cDSxFpUzaopUJn8O4LWO29Dii5f.jpg" group-title="FILMES NOVOS",Uma Questão de Fé
-http://sanyyy.top/movie/853147733/119555943/4269842.mp4
-#EXTINF:-1 type="video" tvg-id="Ele Nunca Morre" tvg-logo="https://image.tmdb.org/t/p/w500/8luTYxMN8DtQouu0RrEsVCMrAd5.jpg" group-title="FILMES NOVOS",Ele Nunca Morre
-http://sanyyy.top/movie/853147733/119555943/4269844.mp4
-#EXTINF:-1 type="video" tvg-id="Pequenos Grandes Heróis" tvg-logo="https://image.tmdb.org/t/p/w500/qz8V4opEXdcY7qeU5djTdrfmuhX.jpg" group-title="FILMES NOVOS",Pequenos Grandes Heróis
-http://sanyyy.top/movie/853147733/119555943/4269937.mp4
-#EXTINF:-1 type="video" tvg-id="Meu Sonho, Seu Filho" tvg-logo="https://image.tmdb.org/t/p/w500/aRcXdOZV1coZmkelaGEgfmTgXx.jpg" group-title="FILMES NOVOS",Meu Sonho, Seu Filho
-http://sanyyy.top/movie/853147733/119555943/4270032.mp4
-#EXTINF:-1 type="video" tvg-id="O Dia da Invasão" tvg-logo="https://image.tmdb.org/t/p/w500/6vDUjlBmMZEDZdT8pqBughuKul3.jpg" group-title="FILMES NOVOS",O Dia da Invasão
-http://sanyyy.top/movie/853147733/119555943/4270122.mp4
-#EXTINF:-1 type="video" tvg-id="As Novas Viagens de Simbad" tvg-logo="https://image.tmdb.org/t/p/w500/evJuLE8cXOWbfj9HTsxfsvSAJoz.jpg" group-title="FILMES NOVOS",As Novas Viagens de Simbad
-http://sanyyy.top/movie/853147733/119555943/4270123.mp4
-#EXTINF:-1 type="video" tvg-id="O Bicho Vai Pegar 2" tvg-logo="https://image.tmdb.org/t/p/w500/itTdFkQd8WdGirR2ooNgWgJPqkS.jpg" group-title="FILMES NOVOS",O Bicho Vai Pegar 2
-http://sanyyy.top/movie/853147733/119555943/4270138.mp4
-#EXTINF:-1 type="video" tvg-id="O Bicho Vai Pegar 3" tvg-logo="https://image.tmdb.org/t/p/w500/cwPUGK0THXrgqaFf4QnG5pdmnJw.jpg" group-title="FILMES NOVOS",O Bicho Vai Pegar 3
-http://sanyyy.top/movie/853147733/119555943/4270139.mp4
-#EXTINF:-1 type="video" tvg-id="Vovó... Zona 3: Tal Pai, Tal Filho" tvg-logo="https://image.tmdb.org/t/p/w500/xfEAuK3Jec66AsccQBvGC2WAcw7.jpg" group-title="FILMES NOVOS",Vovó... Zona 3: Tal Pai, Tal Filho
-http://sanyyy.top/movie/853147733/119555943/4270140.mp4
-#EXTINF:-1 type="video" tvg-id="Luccas e Gi em: Dinossauros" tvg-logo="https://image.tmdb.org/t/p/w500/7qtOpGR1rmf2dFzVka09spF2IlN.jpg" group-title="FILMES NOVOS",Luccas e Gi em: Dinossauros
-http://sanyyy.top/movie/853147733/119555943/4270186.mp4
-#EXTINF:-1 type="video" tvg-id="Desejo de Matar" tvg-logo="https://image.tmdb.org/t/p/w500/yo2FRPhsifn044quPVyMtYlnoyZ.jpg" group-title="FILMES NOVOS",Desejo de Matar
-http://sanyyy.top/movie/853147733/119555943/4270225.mp4
-#EXTINF:-1 type="video" tvg-id="Querido Menino" tvg-logo="https://image.tmdb.org/t/p/w500/ut5sNIXsNb9tHnVJ090V13im4A8.jpg" group-title="FILMES NOVOS",Querido Menino
-http://sanyyy.top/movie/853147733/119555943/4270313.mp4
-#EXTINF:-1 type="video" tvg-id="Rua do Medo: 1978 - Parte 2" tvg-logo="https://image.tmdb.org/t/p/w500/uicSprflqrrhWykOuJjHQ9lSLJ1.jpg" group-title="FILMES NOVOS",Rua do Medo: 1978 - Parte 2
-http://sanyyy.top/movie/853147733/119555943/4270386.mp4
-#EXTINF:-1 type="video" tvg-id="Rua do Medo: 1994 - Parte 1" tvg-logo="https://image.tmdb.org/t/p/w500/kIABUqs2kfFBDa10l2tFxTIKZMH.jpg" group-title="FILMES NOVOS",Rua do Medo: 1994 - Parte 1
-http://sanyyy.top/movie/853147733/119555943/4270387.mp4
-#EXTINF:-1 type="video" tvg-id="Dupla Explosiva (2002)" tvg-logo="https://image.tmdb.org/t/p/w300/1Dua4SbwfQL1guPsW3oEoexaChp.jpg" group-title="FILMES NOVOS",Dupla Explosiva (2002)
-http://sanyyy.top/movie/853147733/119555943/4270389.mp4
-#EXTINF:-1 type="video" tvg-id="Making 'Red Rooms'" tvg-logo="https://image.tmdb.org/t/p/w500/tYG2llXJ3acxCVsIpz4CwbO39rr.jpg" group-title="FILMES NOVOS",Making 'Red Rooms'
-http://sanyyy.top/movie/853147733/119555943/4270390.mp4
-#EXTINF:-1 type="video" tvg-id="007 A Serviço Secreto de Sua Majestade" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vPkS9X0qaPDaHSke0Ji4UJRk9Ye.jpg" group-title="FILMES NOVOS",007 A Serviço Secreto de Sua Majestade
-http://sanyyy.top/movie/853147733/119555943/4221394.mp4
-#EXTINF:-1 type="video" tvg-id="007 A Serviço Secreto de Sua Majestadere" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vPkS9X0qaPDaHSke0Ji4UJRk9Ye.jpg" group-title="FILMES NOVOS",007 A Serviço Secreto de Sua Majestadere
-http://sanyyy.top/movie/853147733/119555943/4221596.mp4
-#EXTINF:-1 type="video" tvg-id="10 Coisas Que Deveríamos Fazer Antes de Nos Separar" tvg-logo="https://image.tmdb.org/t/p/w500/bS1rZqjcvk3WPCXVBgHeDY6FVRC.jpg" group-title="FILMES NOVOS",10 Coisas Que Deveríamos Fazer Antes de Nos Separar
-http://sanyyy.top/movie/853147733/119555943/4221627.mp4
-#EXTINF:-1 type="video" tvg-id="10 Regras Para Salvar um Casamento" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rcmoIeno4fh6QnNmg93TVNq8aj.jpg" group-title="FILMES NOVOS",10 Regras Para Salvar um Casamento
-http://sanyyy.top/movie/853147733/119555943/4221643.mp4
-#EXTINF:-1 type="video" tvg-id="100 Garotas" tvg-logo="https://image.tmdb.org/t/p/w500/nUUbGnf0C0fPromULczpKXiAvPq.jpg" group-title="FILMES NOVOS",100 Garotas
-http://sanyyy.top/movie/853147733/119555943/4221726.mp4
-#EXTINF:-1 type="video" tvg-id="1964: O Brasil Entre Armas e Livros" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kERgnDxb4YXU0c6DDSWZiLmuHC1.jpg" group-title="FILMES NOVOS",1964: O Brasil Entre Armas e Livros
-http://sanyyy.top/movie/853147733/119555943/4221644.mp4
-#EXTINF:-1 type="video" tvg-id="2 Filhos de Francisco" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ub8vYfI1zgW4WItWDQ5mT6q5tzQ.jpg" group-title="FILMES NOVOS",2 Filhos de Francisco
-http://sanyyy.top/movie/853147733/119555943/4221605.mp4
-#EXTINF:-1 type="video" tvg-id="9: A Salvação" tvg-logo="https://image.tmdb.org/t/p/w500/6fe0PbMkDSaGEM6kj5RM5ToMuAL.jpg" group-title="FILMES NOVOS",9: A Salvação
-http://sanyyy.top/movie/853147733/119555943/4221671.mp4
-#EXTINF:-1 type="video" tvg-id="A Abelha Maya: O Filme" tvg-logo="https://image.tmdb.org/t/p/w500/smg2Uf596BuwztwQmb8lt2wAzDk.jpg" group-title="FILMES NOVOS",A Abelha Maya: O Filme
-http://sanyyy.top/movie/853147733/119555943/4221659.mp4
-#EXTINF:-1 type="video" tvg-id="A Abelhinha Maya: O Filme" tvg-logo="https://image.tmdb.org/t/p/w500/68ot38BwgfZjkIYRiuvXCtKDxCL.jpg" group-title="FILMES NOVOS",A Abelhinha Maya: O Filme
-http://sanyyy.top/movie/853147733/119555943/4221660.mp4
-#EXTINF:-1 type="video" tvg-id="A Bela Adormecida" tvg-logo="https://image.tmdb.org/t/p/w500/2MjuCYa6RkhNHmNDl4MqktxK8XH.jpg" group-title="FILMES NOVOS",A Bela Adormecida
-http://sanyyy.top/movie/853147733/119555943/4221672.mp4
-#EXTINF:-1 type="video" tvg-id="A Casa dos Pássaros Mortos" tvg-logo="https://image.tmdb.org/t/p/w500/uKqFS7LoYDZa8LP0CeCxZH19L06.jpg" group-title="FILMES NOVOS",A Casa dos Pássaros Mortos
-http://sanyyy.top/movie/853147733/119555943/4229232.mp4
-#EXTINF:-1 type="video" tvg-id="A Charlie Brown Celebration" tvg-logo="https://image.tmdb.org/t/p/w500/2FJLTvWErabgabH6Z7jibqMj5jq.jpg" group-title="FILMES NOVOS",A Charlie Brown Celebration
-http://sanyyy.top/movie/853147733/119555943/4221673.mp4
-#EXTINF:-1 type="video" tvg-id="A Espada Mágica: A Lenda de Camelot" tvg-logo="https://image.tmdb.org/t/p/w500/kcCQvWUBRQzKB3kgjnJm4I6RRy5.jpg" group-title="FILMES NOVOS",A Espada Mágica: A Lenda de Camelot
-http://sanyyy.top/movie/853147733/119555943/4221722.mp4
-#EXTINF:-1 type="video" tvg-id="A Estirpe dos Malditos" tvg-logo="https://image.tmdb.org/t/p/w500/l8zpr1tq03YPqdOz6aAmnSpD7o6.jpg" group-title="FILMES NOVOS",A Estirpe dos Malditos
-http://sanyyy.top/movie/853147733/119555943/4237404.mp4
-#EXTINF:-1 type="video" tvg-id="A Pequena Sereia - Um Oceano de Aventuras" tvg-logo="https://image.tmdb.org/t/p/w500/nla5BEXPoZOmxeIlyntZqEL9HcM.jpg" group-title="FILMES NOVOS",A Pequena Sereia - Um Oceano de Aventuras
-http://sanyyy.top/movie/853147733/119555943/4221723.mp4
-#EXTINF:-1 type="video" tvg-id="A Verdadeira Dor" tvg-logo="https://image.tmdb.org/t/p/w500/57trFzPPZsmroyBNNg7QZsD21JL.jpg" group-title="FILMES NOVOS",A Verdadeira Dor
-http://sanyyy.top/movie/853147733/119555943/4227431.mp4
-#EXTINF:-1 type="video" tvg-id="Arthur e a Vingança de Maltazard" tvg-logo="https://image.tmdb.org/t/p/w500/qQ5I4Pwrtp4TBHdt7qIG0uguNRM.jpg" group-title="FILMES NOVOS",Arthur e a Vingança de Maltazard
-http://sanyyy.top/movie/853147733/119555943/4221724.mp4
-#EXTINF:-1 type="video" tvg-id="Arthur e os Minimoys" tvg-logo="https://image.tmdb.org/t/p/w500/4h8zDLrDJhZISdYVWVNLPl9WuW5.jpg" group-title="FILMES NOVOS",Arthur e os Minimoys
-http://sanyyy.top/movie/853147733/119555943/4221725.mp4
-#EXTINF:-1 type="video" tvg-id="Cabana 28 - Madrugada do Horror" tvg-logo="https://image.tmdb.org/t/p/w500/yQ4dfA1l4EPGjU4wrGma8Xnhlg1.jpg" group-title="FILMES NOVOS",Cabana 28 - Madrugada do Horror
-http://sanyyy.top/movie/853147733/119555943/4229233.mp4
-#EXTINF:-1 type="video" tvg-id="Dirty Dancing 2: Noites de Havana" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w0wPl3d1yvveInjV2kpO2NCZNMz.jpg" group-title="FILMES NOVOS",Dirty Dancing 2: Noites de Havana
-http://sanyyy.top/movie/853147733/119555943/4221398.mp4
-#EXTINF:-1 type="video" tvg-id="Dirty Dancing: Ritmo Quente" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mUVIRUpqKQa8uKDgyYrQHs6rlbz.jpg" group-title="FILMES NOVOS",Dirty Dancing: Ritmo Quente
-http://sanyyy.top/movie/853147733/119555943/4221397.mp4
-#EXTINF:-1 type="video" tvg-id="Embriagado de Amor" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/24EtiVyAIG9uk7tA5Gwap1XKKMk.jpg" group-title="FILMES NOVOS",Embriagado de Amor
-http://sanyyy.top/movie/853147733/119555943/4221406.mp4
-#EXTINF:-1 type="video" tvg-id="Flamin' Hot: O Sabor que Mudou a História" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/swcV0H1ODbH2Afb9ljYzzdeUyCW.jpg" group-title="FILMES NOVOS",Flamin' Hot: O Sabor que Mudou a História
-http://sanyyy.top/movie/853147733/119555943/4221414.mp4
-#EXTINF:-1 type="video" tvg-id="Flamin' Hot: O Sabor que Mudou a História 4K" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/swcV0H1ODbH2Afb9ljYzzdeUyCW.jpg" group-title="FILMES NOVOS",Flamin' Hot: O Sabor que Mudou a História 4K
-http://sanyyy.top/movie/853147733/119555943/4221416.mp4
-#EXTINF:-1 type="video" tvg-id="Hairspray: Em Busca da Fama" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6xIvGhsiZeY5wKTKw8o0Fi7bey8.jpg" group-title="FILMES NOVOS",Hairspray: Em Busca da Fama
-http://sanyyy.top/movie/853147733/119555943/4221420.mp4
-#EXTINF:-1 type="video" tvg-id="Moana 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dnqgkKoIGf6hErzRm6VtaK1OJrD.jpg" group-title="FILMES NOVOS",Moana 2
-http://sanyyy.top/movie/853147733/119555943/4221404.mp4
-#EXTINF:-1 type="video" tvg-id="O Auto da Compadecida 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aOiXGcZS6Oqknbw13cBdwO3hWij.jpg" group-title="FILMES NOVOS",O Auto da Compadecida 2
-http://sanyyy.top/movie/853147733/119555943/4221405.mp4
-#EXTINF:-1 type="video" tvg-id="O Frio da Morte" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sjhddvSrpNRAhxb3G2gJJ7DehO0.jpg" group-title="FILMES NOVOS",O Frio da Morte
-http://sanyyy.top/movie/853147733/119555943/4221424.mp4
-#EXTINF:-1 type="video" tvg-id="O Jogo da Imitação" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pNa7vGKv04X2jnKifxLCTHPmWUT.jpg" group-title="FILMES NOVOS",O Jogo da Imitação
-http://sanyyy.top/movie/853147733/119555943/4221400.mp4
-#EXTINF:-1 type="video" tvg-id="O Último Duelo" tvg-logo="https://images.justwatch.com/poster/306117474/s166/the-night-shift.avif" group-title="FILMES NOVOS",O Último Duelo
-http://sanyyy.top/movie/853147733/119555943/4221395.
-#EXTINF:-1 type="video" tvg-id="Patos!" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wXWnUhdnSuADRp9w7aAZNHx682v.jpg" group-title="FILMES NOVOS",Patos!
-http://sanyyy.top/movie/853147733/119555943/4221399.mp4
-#EXTINF:-1 type="video" tvg-id="Resident Evil 2: Apocalipse" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r8q9pCcpzclyg2NjOt7DRbHRvG9.jpg" group-title="FILMES NOVOS",Resident Evil 2: Apocalipse
-http://sanyyy.top/movie/853147733/119555943/4221391.mp4
-#EXTINF:-1 type="video" tvg-id="TOC TOC TOC - Ecos do Além" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lI1sqGtJM3PRGVuXvCUPbqeKJGQ.jpg" group-title="FILMES NOVOS",TOC TOC TOC - Ecos do Além
-http://sanyyy.top/movie/853147733/119555943/4221411.mp4
-#EXTINF:-1 type="video" tvg-id="Valor Sentimental" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pTMpLRfB9wUaQ8CEdGEUkyVXwOo.jpg" group-title="FILMES NOVOS",Valor Sentimental
-http://sanyyy.top/movie/853147733/119555943/4221407.mp4
 
 ################################### FILMES LANÇAMENTOS 2026 ###################################
 
@@ -25995,6 +25831,8 @@ http://sanyyy.top/movie/853147733/119555943/3684853.mp4
 
 ################################### MEUS FILMES ###################################
 
+#EXTINF:-1 tvg-id="https://www.tokyvideo.com/br" tvg-logo="https://i.namu.wiki/i/8h46EntPFWqdQV7n1_e18qfwF7pHU6iqACMyNKQwJ6PP_Qihgk8gL0PAD82MHC_saD3Z_7kAhCGgNe5Y8N2blLmS1Mm6rmIP6gbw1Z1GIb5xsT05ApgH-lluDwleuS_MuUI8UFLxFiZF54NzMGyZFQ.webp" group-title="AÇÃO | AVENTURA", Street fighter,Data de lançamento: 15 de outubro de 2026 (Brasil)
+https://cdnst37.tokyvideo.com/videos/928/928691/mp4/0cdf3c41ea903bdeeef23bb615bb3f06b254d6fc7be9bcaa868f007ea367f1f6.mp4?secure=8OECsSITCReY_XxKVltFjw%3D%3D%2C1795870858
 #EXTINF:-1 tvg-id="https://www.runtime.tv/" tvg-logo="https://img1.static-ottera.com/prod/run/video/thumbnails/widescreen/366x206/black_mask_thumbnail_16x9_widescreen_bpor.jpg" group-title="AÇÃO | AVENTURA", MÁSCARA NEGRA
 https://of5xi6lyjh.execute-api.us-west-2.amazonaws.com/dev/media.m3u8?payload=eyJyYXdEdXIiOiI1OTc1IiwibGluQ2hhbklkIjpudWxsLCJwYXJ0bmVySWQiOjUxMzU1MSwic2l0ZSI6InJ1biIsInNjdGVBZFNsYXRlIjpmYWxzZSwiYWRJbmZvIjp7InN0ZEFkcyI6ZmFsc2V9LCJhZE9wcyI6e30sInJlZmVycmVyIjoicnVudGltZS50diIsInNpZ0J5cEtleSI6InloQ1p2aXFMYjdwdmVzbWYyMllQQmtHV3pYcCIsInNsYXRlZFN0aXRjaCI6ZmFsc2UsImZvcmNlX25ld19zdGl0Y2hlciI6MCwibWVkaWFVcmwiOiJodHRwczovL2Nmdm9kLmthbHR1cmEuY29tL2hsc20vcC81MTM1NTEvc3AvNTEzNTUxMDAvc2VydmVGbGF2b3IvZW50cnlJZC8xX3MxdWhnZnVtL3YvMS9wdi8xL2V2LzgvZmxhdm9ySWQvMV80Y3NnZnY2NS9uYW1lL2EubXA0L2luZGV4Lm0zdTgvaW5kZXgtdjEtYTEubTN1OCIsImJhbmR3aWR0aCI6MTQxOTU4OSwicGxhY2Vob2xkZXJTbGF0ZSI6Imh0dHBzOi8vb3Ytc3RhdGljLm90dGVyYXZpc2lvbi5jb20vc2N0ZV92My9kZWZhdWx0L290dGVyYV9kZWZhdWx0X2FkX3NsYXRlXzIwMjIwOTIxXzcyMF9sb3cubTN1OCIsInByZUJ1bXBlciI6Imh0dHBzOi8vb3Ytc3RhdGljLm90dGVyYS50di9idW1wZXJzL3J1bi83MzA5L3J1bl9idW1wZXJfNzMwOV83MjAubTN1OCJ9
 #EXTINF:-1 tvg-id="https://topflix.digital/" tvg-logo="https://topflix.actor/resize/WGROOTZkaWlwWW9hdTdmSCQBjmRaJQONjvRsABoyl5DC1nFM5SmiA8sXpalCONWKOq8-G51J8Kb-f7gbVbOBg6H-fJx1fsGvOPo-q5xeG1rhomYmdtjJx1ZASmzsoVptECUDUpSZJaW0VsPpcrLT_g.webp?w=370&h=556" group-title="SUSPENSE | TERROR", THE YETI Ano:2026
@@ -26007,10 +25845,6 @@ https://video.wixstatic.com/video/db47f8_9f10798ab2534016a6e3e7e2b8dbf9fb/720p/m
 https://megacine.media/a1/out/6/13818/13818_spider-man.brand.new.day.2026.1080p.camrip.dublado.v.4.m3u8
 #EXTINF:-1 tvg-id="https://suatela.net/home" tvg-logo="https://images.justwatch.com/poster/306117474/s166/the-night-shift.avif" group-title="TERROR", VINGANÇA
 https://video.wixstatic.com/video/db47f8_c3aeb74614f748ad9ad885e2990c60b7/480p/mp4/file.mp4
-#EXTINF:-1 tvg-id="https://topflix.digital/" tvg-logo="https://topflix.media/resize/WGROOTZkaWlwWW9hdTdmSCQBjmRaJQONjvRsABoyl5DC1nFM5SmiA8sXpalCONWKOq8-G51J8Kb-f7gbVbOBg9sWtC3EvD8cSp1u5OHZmcwmMOuk_LJ6vWE_SnTLcWc1aWLPKA9BrDaroPS6mbFNoA.webp?w=370&h=556" group-title="AVENTURA | SUSPENSE", MESTRES DO UNIVERSO,Ano:1987,Duração:1hr 46 min
-https://topflix.media/a1/out/6/12248/12248_mestres-do-universo-1987-bluray-1080p-x264-dual-2.0.m3u8
-#EXTINF:-1 tvg-id="https://topflix.digital/" tvg-logo="https://topflix.media/resize/WGROOTZkaWlwWW9hdTdmSCQBjmRaJQONjvRsABoyl5DC1nFM5SmiA8sXpalCONWKOq8-G51J8Kb-f7gbVbOBg_BuTrfTZOP5yB1U08jdOxYC8j3Wal35C6ibkB-DZ07x6CCRdpfl8OtkZqA5-ZIfbA.webp?w=370&h=556" group-title="AÇÃO | F.CIENTÍFICA", MESTRES DO UNIVERSO,Ano:2026,Duração:2hr 13 min
-https://topflix.media/a1/out/6/13474/13474_masters.of.the.universe.2026.1080p.webrip.dublado.m3u8
 
 #EXTINF:-1 tvg-logo="http://br.web.img3.acsta.net/c_215_290/pictures/18/08/27/19/55/1504668.jpg" group-title="TERROR", APARTAMENTO 212: A INFESTAÇÃO
 https://lh3.googleusercontent.com/YsVPOiy90bbordh4Jp6A1z41EikrRqD-ehJ_DHXE0KbZmz_vWEtJvpWAI0UNa3dwHex81MiD3nXm8fAry9ssKQNlXEtMaT8hgyoiYzWnluj2V91yXEo5mbv4c8c2jhnOY-2Fw6Ccvss=m22
