@@ -872,140 +872,453 @@ https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTP Memória" tvg-logo="https://media.rtp.pt/empresa/wp-content/uploads/sites/31/2015/07/rtpMemoria_negativo_horiz_RGB.png" group-title="CANAIS ON-LINE",RTP Memória | Portugal
 https://streaming-live.rtp.pt/liverepeater/estudoemcasa.smil/playlist.m3u8
 
-################################### CANAIS SERIADOS 24H ################################### CANAIS SERIADOS 24H ###################################
+################################### CANAIS | SERIADOS 24H ################################### CANAIS | SERIADOS 24H ###################################
 
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",DEXTER
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",DEXTER
 http://sevt.fun:80/live/159562668/961586862/3424893.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",KENAN E KEL
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",KENAN E KEL
 http://sevt.fun:80/live/159562668/961586862/3424894.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",SHARK TANK BRASIL
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",SHARK TANK BRASIL
 http://sevt.fun:80/live/159562668/961586862/3424895.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",DIÁRIOS DE UM VAMPIRO
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",DIÁRIOS DE UM VAMPIRO
 http://sevt.fun:80/live/159562668/961586862/3424915.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",DOIS HOMENS E MEIO
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",DOIS HOMENS E MEIO
 http://sevt.fun:80/live/159562668/961586862/3424896.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",SMALLVILLE
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",SMALLVILLE
 http://sevt.fun:80/live/159562668/961586862/3424897.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",REBELDE
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",REBELDE
 http://sevt.fun:80/live/159562668/961586862/3424898.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",AMERICAN DAD!
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",AMERICAN DAD!
 http://sevt.fun:80/live/159562668/961586862/3424900.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",GAME OF THRONES
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",GAME OF THRONES
 http://sevt.fun:80/live/159562668/961586862/3424901.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",SOBRENATURAL
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",SOBRENATURAL
 http://sevt.fun:80/live/159562668/961586862/3424902.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",TAPAS E BEIJOS
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",TAPAS E BEIJOS
 http://sevt.fun:80/live/159562668/961586862/3424916.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A ESCOLINHA DO GOLIAS
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A ESCOLINHA DO GOLIAS
 http://sevt.fun:80/live/159562668/961586862/3424903.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",HULK
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",HULK
 http://sevt.fun:80/live/159562668/961586862/3424828.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",FRIENDS
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",FRIENDS
 http://sevt.fun:80/live/159562668/961586862/3424904.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",OS TRAPALHOES
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",OS TRAPALHOES
 http://sevt.fun:80/live/159562668/961586862/3424905.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",NCIS HAVAI
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",NCIS HAVAI
 http://sevt.fun:80/live/159562668/961586862/3424906.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",LEI E ORDEM
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",LEI E ORDEM
 http://sevt.fun:80/live/159562668/961586862/3424907.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",P.O.L.I.C.I.A
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",P.O.L.I.C.I.A
 http://sevt.fun:80/live/159562668/961586862/3424908.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",OS NORMAIS
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",OS NORMAIS
 http://sevt.fun:80/live/159562668/961586862/3424909.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",POLICIA 24H 02
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",POLICIA 24H 02
 http://sevt.fun:80/live/159562668/961586862/3424910.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",POLICIA 24H 04
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",POLICIA 24H 04
 http://sevt.fun:80/live/159562668/961586862/3424911.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",HERCULES
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",HERCULES
 http://sevt.fun:80/live/159562668/961586862/3424912.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",UM MALUCO NO PEDAÇO
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",UM MALUCO NO PEDAÇO
 http://sevt.fun:80/live/159562668/961586862/3424913.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",INVESTIGAÇÃO CRIMINAL
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",INVESTIGAÇÃO CRIMINAL
 http://sevt.fun:80/live/159562668/961586862/3424914.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",TODO MUNDO ODEIA O CHRIS
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",TODO MUNDO ODEIA O CHRIS
 http://sevt.fun:80/live/159562668/961586862/3820849.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",EU A PATROA E AS CRIANCAS 1
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",EU A PATROA E AS CRIANCAS 1
 http://sevt.fun:80/live/159562668/961586862/4229229.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",OS ORIGINAIS
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",OS ORIGINAIS
 http://sevt.fun:80/live/159562668/961586862/4254219.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",AS VISÕES DA RAVEN
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",AS VISÕES DA RAVEN
 http://sevt.fun:80/live/159562668/961586862/4254220.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",DR NOW NOW DIÁRIOS DE PESO
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",DR NOW NOW DIÁRIOS DE PESO
 http://sevt.fun:80/live/159562668/961586862/4254221.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",EU A PATROA E AS CRIANCAS 2
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",EU A PATROA E AS CRIANCAS 2
 http://sevt.fun:80/live/159562668/961586862/4260871.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",EU A PATROA E AS CRIANCAS 3
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",EU A PATROA E AS CRIANCAS 3
 http://sevt.fun:80/live/159562668/961586862/4260882.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",EU A PATROA E AS CRIANCAS 4
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",EU A PATROA E AS CRIANCAS 4
 http://sevt.fun:80/live/159562668/961586862/4260911.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",EU A PATROA E AS CRIANCAS 5
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",EU A PATROA E AS CRIANCAS 5
 http://sevt.fun:80/live/159562668/961586862/4263059.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",TODO MUNDO ODEIA O CHRIS 1
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",TODO MUNDO ODEIA O CHRIS 1
 http://sevt.fun:80/live/159562668/961586862/4263343.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",TODO MUNDO ODEIA O CHRIS 2
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",TODO MUNDO ODEIA O CHRIS 2
 http://sevt.fun:80/live/159562668/961586862/4263344.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",TODO MUNDO ODEIA O CHRIS 3
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",TODO MUNDO ODEIA O CHRIS 3
 http://sevt.fun:80/live/159562668/961586862/4263345.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",TODO MUNDO ODEIA O CHRIS 4
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",TODO MUNDO ODEIA O CHRIS 4
 http://sevt.fun:80/live/159562668/961586862/4263346.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A GRANDE FAMILIA 1
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A GRANDE FAMILIA 1
 http://sevt.fun:80/live/159562668/961586862/4263347.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A GRANDE FAMILIA 2
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A GRANDE FAMILIA 2
 http://sevt.fun:80/live/159562668/961586862/4263348.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A GRANDE FAMILIA 3
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A GRANDE FAMILIA 3
 http://sevt.fun:80/live/159562668/961586862/4263349.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A GRANDE FAMILIA 4
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A GRANDE FAMILIA 4
 http://sevt.fun:80/live/159562668/961586862/4263350.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A GRANDE FAMILIA 5
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A GRANDE FAMILIA 5
 http://sevt.fun:80/live/159562668/961586862/4263444.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A GRANDE FAMILIA 6
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A GRANDE FAMILIA 6
 http://sevt.fun:80/live/159562668/961586862/4263445.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A GRANDE FAMILIA 7
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A GRANDE FAMILIA 7
 http://sevt.fun:80/live/159562668/961586862/4263633.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A GRANDE FAMILIA 8
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A GRANDE FAMILIA 8
 http://sevt.fun:80/live/159562668/961586862/4263634.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",A GRANDE FAMILIA 9
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",A GRANDE FAMILIA 9
 http://sevt.fun:80/live/159562668/961586862/4263635.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",AEROPORTO AREA RESTRITA
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",AEROPORTO AREA RESTRITA
 http://sevt.fun:80/live/159562668/961586862/4263639.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",ZACK & CODI GEMEOS A BORDO 1
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",ZACK & CODI GEMEOS A BORDO 1
 http://sevt.fun:80/live/159562668/961586862/4263853.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",ZACK & CODI GEMEOS A BORDO 2
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",ZACK & CODI GEMEOS A BORDO 2
 http://sevt.fun:80/live/159562668/961586862/4264354.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",COMO EU CONHECI SUA MÃE 1
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",COMO EU CONHECI SUA MÃE 1
 http://sevt.fun:80/live/159562668/961586862/4266782.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",COMO EU CONHECI SUA MÃE 2
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",COMO EU CONHECI SUA MÃE 2
 http://sevt.fun:80/live/159562668/961586862/4266783.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",COMO EU CONHECI SUA MÃE 3
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",COMO EU CONHECI SUA MÃE 3
 http://sevt.fun:80/live/159562668/961586862/4266784.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",COMO EU CONHECI SUA MÃE 4
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",COMO EU CONHECI SUA MÃE 4
 http://sevt.fun:80/live/159562668/961586862/4266785.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",COMO EU CONHECI SUA MÃE 5
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",COMO EU CONHECI SUA MÃE 5
 http://sevt.fun:80/live/159562668/961586862/4266786.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",COMO EU CONHECI SUA MÃE 6
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",COMO EU CONHECI SUA MÃE 6
 http://sevt.fun:80/live/159562668/961586862/4266912.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",COMO EU CONHECI SUA MÃE 7
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",COMO EU CONHECI SUA MÃE 7
 http://sevt.fun:80/live/159562668/961586862/4266917.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",COMO EU CONHECI SUA MÃE 8
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",COMO EU CONHECI SUA MÃE 8
 http://sevt.fun:80/live/159562668/961586862/4266922.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",COMO EU CONHECI SUA MÃE 9
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",COMO EU CONHECI SUA MÃE 9
 http://sevt.fun:80/live/159562668/961586862/4266925.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 1 e 2
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 1 e 2
 http://sevt.fun:80/live/159562668/961586862/4267138.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",Chuck Norris: O Homem da Lei 3
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",Chuck Norris: O Homem da Lei 3
 http://sevt.fun:80/live/159562668/961586862/4267139.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 4
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 4
 http://sevt.fun:80/live/159562668/961586862/4267140.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 5
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 5
 http://sevt.fun:80/live/159562668/961586862/4267141.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 6
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 6
 http://sevt.fun:80/live/159562668/961586862/4267142.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 7
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 7
 http://sevt.fun:80/live/159562668/961586862/4267143.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 8
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 8
 http://sevt.fun:80/live/159562668/961586862/4267144.m3u8
-#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 9
+#EXTINF:0 tvg-id="ext" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.jZHnekS6x53CMr0e0bj9TAHaF7?r=0&pid=Api&h=220&P=0" group-title="CANAIS | SERIADOS 24H",CHUCK NORIS: O HOMEM DA LEI 9
 http://sevt.fun:80/live/159562668/961586862/4267145.m3u8
+
+################################### CANAIS | 24H DESENHOS ################################### CANAIS | 24H DESENHOS ###################################
+
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",LILO E STITCH
+http://sevt.fun:80/live/159562668/961586862/3424810.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",3 PALAVRINHAS
+http://sevt.fun:80/live/159562668/961586862/3424811.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",44 GATOS
+http://sevt.fun:80/live/159562668/961586862/3424812.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A CASA DO MICKEY
+http://sevt.fun:80/live/159562668/961586862/3424813.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A CASA MAGICA DA GABBY
+http://sevt.fun:80/live/159562668/961586862/3424814.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A CORRIDA MALUCA
+http://sevt.fun:80/live/159562668/961586862/3424815.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A PEQUENA SEREIA
+http://sevt.fun:80/live/159562668/961586862/3424870.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",OS CAVALEIROS DO ZODÍACO ÔMEGA
+http://sevt.fun:80/live/159562668/961586862/3424872.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A SUPER MAQUINA
+http://sevt.fun:80/live/159562668/961586862/3424867.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",M. BEAN
+http://sevt.fun:80/live/159562668/961586862/3424868.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",AS AVENTURAS DE JACKIE CHAN
+http://sevt.fun:80/live/159562668/961586862/3424884.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",PERDIDOS NO ESPAÇO
+http://sevt.fun:80/live/159562668/961586862/3424871.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",TAINA
+http://sevt.fun:80/live/159562668/961586862/3424866.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",MUCHA LUCHA
+http://sevt.fun:80/live/159562668/961586862/3424883.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",BEN 10
+http://sevt.fun:80/live/159562668/961586862/3424816.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",BOB ESPONJA
+http://sevt.fun:80/live/159562668/961586862/3424817.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",BOB ZOOM
+http://sevt.fun:80/live/159562668/961586862/3424885.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",FULL METAL ALCHEMIST
+http://sevt.fun:80/live/159562668/961586862/3424873.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",CAVALEIROS DOS ZODIACOS
+http://sevt.fun:80/live/159562668/961586862/3424818.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",CAVERNA DO DRAGÃO
+http://sevt.fun:80/live/159562668/961586862/3424874.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",CDZ SAINT SEYA
+http://sevt.fun:80/live/159562668/961586862/3424819.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",CHAPOLIN COLORADO
+http://sevt.fun:80/live/159562668/961586862/3424820.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",CHAVES
+http://sevt.fun:80/live/159562668/961586862/3424821.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",BUBU E AS CORUJINHAS
+http://sevt.fun:80/live/159562668/961586862/3424892.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",BOKU NO HERO
+http://sevt.fun:80/live/159562668/961586862/3424875.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",SUPER DRAGON BALL HERO
+http://sevt.fun:80/live/159562668/961586862/3424876.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DESENHOS BIBLICOS
+http://sevt.fun:80/live/159562668/961586862/3424877.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DESENHOS NOVO TESTAMENTO
+http://sevt.fun:80/live/159562668/961586862/3424886.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",BEYBLADE
+http://sevt.fun:80/live/159562668/961586862/3424878.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DIGIMON
+http://sevt.fun:80/live/159562668/961586862/3424822.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DOUG FUNNIE
+http://sevt.fun:80/live/159562668/961586862/3424889.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DRAGON BALL Z
+http://sevt.fun:80/live/159562668/961586862/3424823.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",BOZO SHOW
+http://sevt.fun:80/live/159562668/961586862/3424899.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",MIRACULOUS
+http://sevt.fun:80/live/159562668/961586862/3424879.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",POKEMON
+http://sevt.fun:80/live/159562668/961586862/3424891.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",O MUNDO DE GREG
+http://sevt.fun:80/live/159562668/961586862/3424881.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",FUTURAMA
+http://sevt.fun:80/live/159562668/961586862/3424824.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",GALINHA BABY
+http://sevt.fun:80/live/159562668/961586862/3424825.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",GALINHA PINTADINHA
+http://sevt.fun:80/live/159562668/961586862/3424826.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DIGIMON SAVERS
+http://sevt.fun:80/live/159562668/961586862/3424827.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",JHONNY TEST
+http://sevt.fun:80/live/159562668/961586862/3424829.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",JOSIE E AS GATINHAS
+http://sevt.fun:80/live/159562668/961586862/3424880.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",JOVENS TITAS
+http://sevt.fun:80/live/159562668/961586862/3424830.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",KRYPTO O SUPER CAO
+http://sevt.fun:80/live/159562668/961586862/3424831.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",LILO E STICH
+http://sevt.fun:80/live/159562668/961586862/3424890.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",LOONEY TUNES
+http://sevt.fun:80/live/159562668/961586862/3424832.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",LOONEY TUNES BABY
+http://sevt.fun:80/live/159562668/961586862/3424833.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",MARSHA E O URSO
+http://sevt.fun:80/live/159562668/961586862/3424887.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",MICKEY E DONALD
+http://sevt.fun:80/live/159562668/961586862/3424834.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",MISTER MAGOO
+http://sevt.fun:80/live/159562668/961586862/3424835.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",REVENGE
+http://sevt.fun:80/live/159562668/961586862/3424836.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",MUNDO BITA
+http://sevt.fun:80/live/159562668/961586862/3424837.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",NARUTO SHIPPUDEN
+http://sevt.fun:80/live/159562668/961586862/3424838.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DU DUDU E EDU
+http://sevt.fun:80/live/159562668/961586862/3424888.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",SUPERMAN
+http://sevt.fun:80/live/159562668/961586862/3424882.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",X-MEN EVOLUTION
+http://sevt.fun:80/live/159562668/961586862/3424839.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",OS SIMPSONS
+http://sevt.fun:80/live/159562668/961586862/3424840.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DRAGON BALL GT
+http://sevt.fun:80/live/159562668/961586862/3424841.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",OS JETSONS
+http://sevt.fun:80/live/159562668/961586862/3424869.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",PINK E O CEREBRO
+http://sevt.fun:80/live/159562668/961586862/3424842.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",POCOYO
+http://sevt.fun:80/live/159562668/961586862/3424843.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",POKEMON
+http://sevt.fun:80/live/159562668/961586862/3424844.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DARKWING DUCK
+http://sevt.fun:80/live/159562668/961586862/3424845.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",SCOOBY DOO
+http://sevt.fun:80/live/159562668/961586862/3424846.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",SHURATO
+http://sevt.fun:80/live/159562668/961586862/3424847.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",SNOOPY
+http://sevt.fun:80/live/159562668/961586862/3424848.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",SONIC X
+http://sevt.fun:80/live/159562668/961586862/3424849.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",SPACE GOOFS
+http://sevt.fun:80/live/159562668/961586862/3424850.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",AVATAR A LENDA DE AANG
+http://sevt.fun:80/live/159562668/961586862/3424851.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",CASTLEVANIA
+http://sevt.fun:80/live/159562668/961586862/3424852.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",FUDENCIO E SEUS AMIGOS
+http://sevt.fun:80/live/159562668/961586862/3424853.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",BEYBLADE
+http://sevt.fun:80/live/159562668/961586862/3424854.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",THUNDERCATS
+http://sevt.fun:80/live/159562668/961586862/3424855.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",TOM E JERRY
+http://sevt.fun:80/live/159562668/961586862/3424857.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",TRANSFORMES
+http://sevt.fun:80/live/159562668/961586862/3424858.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",TRANSFORMES BEAST MACHINES
+http://sevt.fun:80/live/159562668/961586862/3424859.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",TRES ESPIÃS DEMAIS
+http://sevt.fun:80/live/159562668/961586862/3424860.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",TURMA DA MONICA
+http://sevt.fun:80/live/159562668/961586862/3424861.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",UMA FAMILIA DA PESADA
+http://sevt.fun:80/live/159562668/961586862/3424862.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",URSINHOS CARINHOSOS
+http://sevt.fun:80/live/159562668/961586862/3424863.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",X-MEN
+http://sevt.fun:80/live/159562668/961586862/3424864.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",PEIXONAUTA
+http://sevt.fun:80/live/159562668/961586862/3424865.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Ben 10 (2005)
+http://sevt.fun:80/live/159562668/961586862/4260779.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",DISNEY ESPECIAL
+http://sevt.fun:80/live/159562668/961586862/4260907.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",ANGRY BIRDS
+http://sevt.fun:80/live/159562668/961586862/4260922.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Pica-Pau O Novo
+http://sevt.fun:80/live/159562668/961586862/4294224.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",101 Dalmatas
+http://sevt.fun:80/live/159562668/961586862/4294571.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",3 Palavrinhas
+http://sevt.fun:80/live/159562668/961586862/4294573.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A Casa Coruja 2020
+http://sevt.fun:80/live/159562668/961586862/4294574.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A Casa do Mickey Mouse (1-2) (2006)
+http://sevt.fun:80/live/159562668/961586862/4294575.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A Casa do Mickey Mouse (3-5) (2006)
+http://sevt.fun:80/live/159562668/961586862/4294576.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A Casa Mágica da Gabby (2021)
+http://sevt.fun:80/live/159562668/961586862/4294577.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A família Addams 1964
+http://sevt.fun:80/live/159562668/961586862/4294578.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A Nova pantera Cor de Rosa 1993
+http://sevt.fun:80/live/159562668/961586862/4294579.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A Turma do Charlie Brown e Snoopy (1983)
+http://sevt.fun:80/live/159562668/961586862/4294580.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A Turma do Pateta (1992)
+http://sevt.fun:80/live/159562668/961586862/4294582.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",A Vaca e o Frango (1997)
+http://sevt.fun:80/live/159562668/961586862/4294583.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Aaahh!!! Monstros 1994
+http://sevt.fun:80/live/159562668/961586862/4294584.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Alien TV (2020)
+http://sevt.fun:80/live/159562668/961586862/4294585.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",American Dad! (2005)
+http://sevt.fun:80/live/159562668/961586862/4294586.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Ana Pimentinha (1997)
+http://sevt.fun:80/live/159562668/961586862/4294587.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Andy Panda
+http://sevt.fun:80/live/159562668/961586862/4294588.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Animaniacs (2020)
+http://sevt.fun:80/live/159562668/961586862/4294631.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Apenas um Show (2010)
+http://sevt.fun:80/live/159562668/961586862/4294706.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Arlequina [1-3] (2020)
+http://sevt.fun:80/live/159562668/961586862/4294738.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",As Aventuras de Jackie Chan [1-3] (2000)
+http://sevt.fun:80/live/159562668/961586862/4294744.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",As Aventuras de Sunny Bunnies (2015)
+http://sevt.fun:80/live/159562668/961586862/4294774.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",As Aventuras de Tom e Jerry (2006)
+http://sevt.fun:80/live/159562668/961586862/4294802.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Batman: A Série Animada (1992)
+http://sevt.fun:80/live/159562668/961586862/4294849.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Corrida Maluca (1968)
+http://sevt.fun:80/live/159562668/961586862/4294862.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Manda-Chuva (1961)
+http://sevt.fun:80/live/159562668/961586862/4294874.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",O Show de Tom e Jerry [1-2] (2014)
+http://sevt.fun:80/live/159562668/961586862/4295107.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",O Show de Tom e Jerry [3-4] (2014)
+http://sevt.fun:80/live/159562668/961586862/4295137.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Zouk a Bruxinha (2021)
+http://sevt.fun:80/live/159562668/961586862/4295146.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Beyblade (2001) 1
+http://sevt.fun:80/live/159562668/961586862/4297678.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Beyblade (2001) 2
+http://sevt.fun:80/live/159562668/961586862/4297679.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Beyblade (2001) 3
+http://sevt.fun:80/live/159562668/961586862/4297680.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",As Meninas Superpoderosas (2016)
+http://sevt.fun:80/live/159562668/961586862/4297681.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",As Meninas Superpoderosas (1998) [1-2]
+http://sevt.fun:80/live/159562668/961586862/4297682.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",As Novas Aventuras do Superman 1966
+http://sevt.fun:80/live/159562668/961586862/4297683.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",As Tartarugas Ninja 1987
+http://sevt.fun:80/live/159562668/961586862/4297684.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",As Tartarugas Ninjas (2012)
+http://sevt.fun:80/live/159562668/961586862/4297685.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Barbie: Life in the Dreamhouse (2012)
+http://sevt.fun:80/live/159562668/961586862/4297686.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Beat Bugs (2016)
+http://sevt.fun:80/live/159562668/961586862/4297687.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Blaze E Os Monster Machines 2014
+http://sevt.fun:80/live/159562668/961586862/4297688.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Bob Esponja (1999)  [1-3]
+http://sevt.fun:80/live/159562668/961586862/4297689.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Caçadores de Bugs (2020)
+http://sevt.fun:80/live/159562668/961586862/4297730.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Capitão Planeta (1990)
+http://sevt.fun:80/live/159562668/961586862/4297731.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Captain Tsubasa (2018)
+http://sevt.fun:80/live/159562668/961586862/4297732.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Caverna do Dragão (1983)
+http://sevt.fun:80/live/159562668/961586862/4297733.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Chapolin e Os Colorados (2025)
+http://sevt.fun:80/live/159562668/961586862/4297734.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",1 Chaves Em Desenho Animado (2006)
+http://sevt.fun:80/live/159562668/961586862/4297735.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",2 Chaves Em Desenho Animado (2006)
+http://sevt.fun:80/live/159562668/961586862/4297736.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",1 Cocoricó (1996)
+http://sevt.fun:80/live/159562668/961586862/4297737.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",2 Cocoricó (1996)
+http://sevt.fun:80/live/159562668/961586862/4297738.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Os Cavaleiros do Zodíaco (1986) 1
+http://sevt.fun:80/live/159562668/961586862/4297739.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Os Cavaleiros do Zodíaco (1986) 2
+http://sevt.fun:80/live/159562668/961586862/4297740.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",1 Os Cavaleiros do Zodíaco: Ômega (2012)
+http://sevt.fun:80/live/159562668/961586862/4297741.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",2 Os Cavaleiros do Zodíaco: Ômega (2012)
+http://sevt.fun:80/live/159562668/961586862/4297742.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Conan: O Menino do Futuro (1978)
+http://sevt.fun:80/live/159562668/961586862/4297743.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Coragem o Cão Covarde (1999)
+http://sevt.fun:80/live/159562668/961586862/4297744.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Dennis o Pimentinha (1993)
+http://sevt.fun:80/live/159562668/961586862/4297745.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Desenhos Bíblicos (1992)
+http://sevt.fun:80/live/159562668/961586862/4297746.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Digimon Adventure (1999)
+http://sevt.fun:80/live/159562668/961586862/4297747.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Digimon Savers (2006)
+http://sevt.fun:80/live/159562668/961586862/4297748.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Digimon Tamers (2001)
+http://sevt.fun:80/live/159562668/961586862/4297749.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Digimon Xros Wars (2010)
+http://sevt.fun:80/live/159562668/961586862/4297750.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Dora a Aventureira (2000)  [1-3]
+http://sevt.fun:80/live/159562668/961586862/4297751.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Dora a Aventureira (2000) [4-7]
+http://sevt.fun:80/live/159562668/961586862/4297752.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Dragon Ball Classic (1986) 1
+http://sevt.fun:80/live/159562668/961586862/4297753.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Dragon Ball Classic (1986) 2
+http://sevt.fun:80/live/159562668/961586862/4297754.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Dragon Ball Classic (1986) 3
+http://sevt.fun:80/live/159562668/961586862/4297755.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Dragon Ball Z (1989) [1-2]
+http://sevt.fun:80/live/159562668/961586862/4297756.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Dragon Ball Z (1989) [3-4]
+http://sevt.fun:80/live/159562668/961586862/4297757.m3u8
+#EXTINF:0 tvg-id="ext" group-title="CANAIS | 24H DESENHOS",Dragon Ball Z (1989) [5-6]
+http://sevt.fun:80/live/159562668/961586862/4297758.m3u8
 
 ################################### NOVELAS ################################### NOVELAS ###################################
 
